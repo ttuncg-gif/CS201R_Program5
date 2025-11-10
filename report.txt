@@ -1,0 +1,454 @@
+Initial:
+YOUR MEDIA LIBRARY
+Movies: 20
+Books: 16
+Songs: 30
+Items: 66
+
+----- Command: M -----
+M  To Kill a Mockingbird          Horton Foote           5  Drama             129  1962   Stars: Gregory Peck, Mary Badham
+M  Ferris Bueller's Day Off       John Hughes            7  Comedy            103  1986   Stars: Matthew Broderick, Alan Ruck, Jennifer Grey
+M  Rocky                          Sylvester Stallone     7  Action            119  1976   Stars: Sylvester Stallone, Carl Weathers
+M  Jaws                           Steven Spielberg       5  Action            129  1975   Stars: Roy Scheider, Richard Dreyfuss
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991   Stars: Alva Rogers, Cora Lee Day
+M  Raiders of the Lost Ark        George Lucas           6  Action            115  1981   Stars: Harrison Ford, Karen Allen
+M  Star Wars IV                   George Lucas           6  Action            121  1977   Stars: Mark Hamill, Carrie Fisher, Harrison Ford, Alec Guiness
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995   Stars: Richard Dreyfuss, Jay Thomas, Glenne Headly
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017   Stars: Ryan Gosling, Harrison Ford
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993   Stars: Sam Neill, Jeff Goldblum
+M  Dune                           Denise Villeneuve      7  Sci-Fi            155  2021   Stars: Timothee Chalamet, Zendaya
+M  Fight Club                     David Fincher         10  Drama            7219  1999   Stars: Brad Pitt, Edward Norton
+M  Percy Jackson and the Light... Chris Columbus         2  Fantasy           119  2010   Stars: Logan Lerman, Alexandra Daddario
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014   Stars: Ralph Fiennes, Saoirse Ronan
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978   Stars: Christopher Reeve, Gene Hackman, Margo Kidder
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002   Stars: Rumi Hiiragi, Miyu Irino
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014   Stars: Ben Affleck, Rosamund Pike
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016   Stars: Mahershala Ali, Naomi Harris
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013   Stars: Leonardo DiCaprio, Jonah Hill
+M  Maximum Overdrive              Stephen King           5  Horror            167  1986   Stars: Emilio Estivez, Pat Hingle, Laura Harrington
+
+----- Command: B -----
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960   WeeksNYT: 4
+B  Animal Farm                    George Orwell          8  Allegory          112  1945   WeeksNYT: 6
+B  The Great Gatsby               F.Scott Fitzgerald     7  Modernist novel   205  1925   WeeksNYT: 10
+B  The Catcher in the Rye         JD Salinger            3  Coming of Age     234  1951   WeeksNYT: 9
+B  Lord of the Flies              William Golding        6  Adventure         224  1954   WeeksNYT: 3
+B  Of Mice and Men                John Steinbeck         5  Tragedy           107  1937   WeeksNYT: 15
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000   WeeksNYT: 0
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009   WeeksNYT: 16
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984   WeeksNYT: 16
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009   WeeksNYT: 15
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015   WeeksNYT: 20
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993   WeeksNYT: 10
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+B  The Hunger Games               Suzanne Collins        7  Action            284  2008   WeeksNYT: 15
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921   WeeksNYT: 2
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010   WeeksNYT: 5
+
+----- Command: S -----
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Ball if I want to              Da Baby               10  Rap               192  2021   Top40: yes
+S  Call out my name               The Weeknd             8  R&B               228  2021   Top40: no
+S  Yesterday                      Beatles                8  Rock              123  1965   Top40: yes
+S  Compass                        The Neighbourhood      8  Indie             167  2018   Top40: yes
+S  Easy on me                     Adele                  6  pop               332  2021   Top40: no
+S  Figures                        Jessie Reyez           8  R&B               240  2018   Top40: no
+S  First Love / Late Spring       Mitski                10  Indie             278  2014   Top40: yes
+S  Frozen                         Sabrina Lauduio        5  R&B               242  2017   Top40: yes
+S  Garden Grove                   Sublime               10  Reggae            262  1998   Top40: no
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014   Top40: yes
+S  Holy Ghost                     Borns                  8  Choir             256  2015   Top40: yes
+S  kal ho na ho                   singh                  9  Punajbi           241  2009   Top40: no
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+S  nasha ha                       Ali zafar              8  normal one        258  2010   Top40: no
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015   Top40: no
+S  Phali dafa                     Atif aslam             9  urdu              284  2017   Top40: no
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018   Top40: yes
+S  Slacker                        Tech N9ne             10  Rap               257  2002   Top40: yes
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012   Top40: no
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019   Top40: yes
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021   Top40: no
+S  Tik Tok                        Kesha                  9  Pop               199  2009   Top40: yes
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+S  Wake Up                        Eden                   9  Alternative       279  2015   Top40: no
+
+----- Command: A,8 -----
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991   Stars: Alva Rogers, Cora Lee Day
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995   Stars: Richard Dreyfuss, Jay Thomas, Glenne Headly
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960   WeeksNYT: 4
+B  Animal Farm                    George Orwell          8  Allegory          112  1945   WeeksNYT: 6
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017   Stars: Ryan Gosling, Harrison Ford
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993   Stars: Sam Neill, Jeff Goldblum
+M  Fight Club                     David Fincher         10  Drama            7219  1999   Stars: Brad Pitt, Edward Norton
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014   Stars: Ralph Fiennes, Saoirse Ronan
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978   Stars: Christopher Reeve, Gene Hackman, Margo Kidder
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002   Stars: Rumi Hiiragi, Miyu Irino
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014   Stars: Ben Affleck, Rosamund Pike
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016   Stars: Mahershala Ali, Naomi Harris
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013   Stars: Leonardo DiCaprio, Jonah Hill
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000   WeeksNYT: 0
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009   WeeksNYT: 16
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984   WeeksNYT: 16
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009   WeeksNYT: 15
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015   WeeksNYT: 20
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993   WeeksNYT: 10
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921   WeeksNYT: 2
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010   WeeksNYT: 5
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Ball if I want to              Da Baby               10  Rap               192  2021   Top40: yes
+S  Call out my name               The Weeknd             8  R&B               228  2021   Top40: no
+S  Yesterday                      Beatles                8  Rock              123  1965   Top40: yes
+S  Compass                        The Neighbourhood      8  Indie             167  2018   Top40: yes
+S  Figures                        Jessie Reyez           8  R&B               240  2018   Top40: no
+S  First Love / Late Spring       Mitski                10  Indie             278  2014   Top40: yes
+S  Garden Grove                   Sublime               10  Reggae            262  1998   Top40: no
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014   Top40: yes
+S  Holy Ghost                     Borns                  8  Choir             256  2015   Top40: yes
+S  kal ho na ho                   singh                  9  Punajbi           241  2009   Top40: no
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+S  nasha ha                       Ali zafar              8  normal one        258  2010   Top40: no
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015   Top40: no
+S  Phali dafa                     Atif aslam             9  urdu              284  2017   Top40: no
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018   Top40: yes
+S  Slacker                        Tech N9ne             10  Rap               257  2002   Top40: yes
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012   Top40: no
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019   Top40: yes
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021   Top40: no
+S  Tik Tok                        Kesha                  9  Pop               199  2009   Top40: yes
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+S  Wake Up                        Eden                   9  Alternative       279  2015   Top40: no
+
+----- Command: T -----
+Current:
+YOUR MEDIA LIBRARY
+Movies: 20
+Books: 16
+Songs: 30
+Items: 66
+
+
+----- Command: M,11 -----
+
+----- Command: S,-3 -----
+
+----- Command: B,8 -----
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960   WeeksNYT: 4
+B  Animal Farm                    George Orwell          8  Allegory          112  1945   WeeksNYT: 6
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000   WeeksNYT: 0
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009   WeeksNYT: 16
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984   WeeksNYT: 16
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009   WeeksNYT: 15
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015   WeeksNYT: 20
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993   WeeksNYT: 10
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921   WeeksNYT: 2
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010   WeeksNYT: 5
+
+----- Command: S,9 -----
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Ball if I want to              Da Baby               10  Rap               192  2021   Top40: yes
+S  First Love / Late Spring       Mitski                10  Indie             278  2014   Top40: yes
+S  Garden Grove                   Sublime               10  Reggae            262  1998   Top40: no
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014   Top40: yes
+S  kal ho na ho                   singh                  9  Punajbi           241  2009   Top40: no
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015   Top40: no
+S  Phali dafa                     Atif aslam             9  urdu              284  2017   Top40: no
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018   Top40: yes
+S  Slacker                        Tech N9ne             10  Rap               257  2002   Top40: yes
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021   Top40: no
+S  Tik Tok                        Kesha                  9  Pop               199  2009   Top40: yes
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+S  Wake Up                        Eden                   9  Alternative       279  2015   Top40: no
+
+----- Command: A,-5 -----
+
+----- Command: A,10 -----
+M  Fight Club                     David Fincher         10  Drama            7219  1999   Stars: Brad Pitt, Edward Norton
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014   Stars: Ben Affleck, Rosamund Pike
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016   Stars: Mahershala Ali, Naomi Harris
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013   Stars: Leonardo DiCaprio, Jonah Hill
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984   WeeksNYT: 16
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015   WeeksNYT: 20
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921   WeeksNYT: 2
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010   WeeksNYT: 5
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Ball if I want to              Da Baby               10  Rap               192  2021   Top40: yes
+S  First Love / Late Spring       Mitski                10  Indie             278  2014   Top40: yes
+S  Garden Grove                   Sublime               10  Reggae            262  1998   Top40: no
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014   Top40: yes
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015   Top40: no
+S  Slacker                        Tech N9ne             10  Rap               257  2002   Top40: yes
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021   Top40: no
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+
+----- Command: N,M,Hidden Figures,Theodore Melfi,9,Drama,126,2016,Jaraji P Henson,Octavia Spencer,Janelle Monae -----
+
+----- Command: N,M,Psych 2: Lassie Come Home,Steve Franks,16,Comedy,115,2020,James Roday,Dule Hill,Timothy Omundson -----
+
+----- Command: N,S,Africa,Toto,7,rock,295,1982,1 -----
+
+----- Command: N,S,Respect,Aretha Franklin,ERROR,R&B,281,1967,1 -----
+
+----- Command: N,S,Strawberry Fields Forever,Beatles,9,Pop,ERROR,1967,0 -----
+
+----- Command: N,S,Strawberry Fields Forever,Beatles,9,Pop,185,1967,ERROR -----
+
+----- Command: N,S,Strawberry Fields Forever,Beatles,9,Pop,185,1967,1 -----
+
+----- Command: N,S,Bohemian Rhapsody,Queen,8,rock,355,1975,1 -----
+
+----- Command: N,B,Close Encounters,Steven Spielberg,5,Science Fiction,256,1997,ERROR -----
+
+----- Command: N,B,Close Encounters,Steven Spielberg,5,Science Fiction,256,1997,5 -----
+
+----- Command: N,B,The Brothers Hawthorne,Jennifer Lynn Barnes,9,Mystery,400,ERROR,0 -----
+
+----- Command: N,B,Lessons in Chemistry,Bonnie Garmus,5,Humor,320,2026,0 -----
+
+----- Command: N,B,Lessons in Chemistry,Bonnie Garmus,5,Humor,320,2022,5 -----
+
+----- Command: N,S,Yellow Submarine,Beatles,8,Pop,310,1966,1 -----
+
+----- Command: S,9 -----
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Ball if I want to              Da Baby               10  Rap               192  2021   Top40: yes
+S  First Love / Late Spring       Mitski                10  Indie             278  2014   Top40: yes
+S  Garden Grove                   Sublime               10  Reggae            262  1998   Top40: no
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014   Top40: yes
+S  kal ho na ho                   singh                  9  Punajbi           241  2009   Top40: no
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015   Top40: no
+S  Phali dafa                     Atif aslam             9  urdu              284  2017   Top40: no
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018   Top40: yes
+S  Slacker                        Tech N9ne             10  Rap               257  2002   Top40: yes
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021   Top40: no
+S  Tik Tok                        Kesha                  9  Pop               199  2009   Top40: yes
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+S  Wake Up                        Eden                   9  Alternative       279  2015   Top40: no
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967   Top40: yes
+
+----- Command: A,Pop -----
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Easy on me                     Adele                  6  pop               332  2021   Top40: no
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012   Top40: no
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019   Top40: yes
+S  Tik Tok                        Kesha                  9  Pop               199  2009   Top40: yes
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967   Top40: yes
+S  Yellow Submarine               Beatles                8  Pop               310  1966   Top40: yes
+
+----- Command: B,7 -----
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960   WeeksNYT: 4
+B  Animal Farm                    George Orwell          8  Allegory          112  1945   WeeksNYT: 6
+B  The Great Gatsby               F.Scott Fitzgerald     7  Modernist novel   205  1925   WeeksNYT: 10
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000   WeeksNYT: 0
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009   WeeksNYT: 16
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984   WeeksNYT: 16
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009   WeeksNYT: 15
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015   WeeksNYT: 20
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993   WeeksNYT: 10
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+B  The Hunger Games               Suzanne Collins        7  Action            284  2008   WeeksNYT: 15
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921   WeeksNYT: 2
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010   WeeksNYT: 5
+
+----- Command: M,8 -----
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991   Stars: Alva Rogers, Cora Lee Day
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995   Stars: Richard Dreyfuss, Jay Thomas, Glenne Headly
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017   Stars: Ryan Gosling, Harrison Ford
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993   Stars: Sam Neill, Jeff Goldblum
+M  Fight Club                     David Fincher         10  Drama            7219  1999   Stars: Brad Pitt, Edward Norton
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014   Stars: Ralph Fiennes, Saoirse Ronan
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978   Stars: Christopher Reeve, Gene Hackman, Margo Kidder
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002   Stars: Rumi Hiiragi, Miyu Irino
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014   Stars: Ben Affleck, Rosamund Pike
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016   Stars: Mahershala Ali, Naomi Harris
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013   Stars: Leonardo DiCaprio, Jonah Hill
+M  Hidden Figures                 Theodore Melfi         9  Drama             126  2016   Stars: Jaraji P Henson, Octavia Spencer, Janelle Monae
+
+----- Command: B,15 -----
+
+----- Command: B,Suspense -----
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+
+----- Command: K,Stephen King -----
+M  Maximum Overdrive              Stephen King           5  Horror            167  1986   Stars: Emilio Estivez, Pat Hingle, Laura Harrington
+
+----- Command: M,Action -----
+M  Rocky                          Sylvester Stallone     7  Action            119  1976   Stars: Sylvester Stallone, Carl Weathers
+M  Jaws                           Steven Spielberg       5  Action            129  1975   Stars: Roy Scheider, Richard Dreyfuss
+M  Raiders of the Lost Ark        George Lucas           6  Action            115  1981   Stars: Harrison Ford, Karen Allen
+M  Star Wars IV                   George Lucas           6  Action            121  1977   Stars: Mark Hamill, Carrie Fisher, Harrison Ford, Alec Guiness
+
+----- Command: S,R&B -----
+S  Call out my name               The Weeknd             8  R&B               228  2021   Top40: no
+S  Figures                        Jessie Reyez           8  R&B               240  2018   Top40: no
+S  Frozen                         Sabrina Lauduio        5  R&B               242  2017   Top40: yes
+
+----- Command: S,Rock -----
+S  Yesterday                      Beatles                8  Rock              123  1965   Top40: yes
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+S  Africa                         Toto                   7  rock              295  1982   Top40: yes
+S  Bohemian Rhapsody              Queen                  8  rock              355  1975   Top40: yes
+
+----- Command: S,none -----
+
+----- Command: L,Hidden Figures -----
+Stars: Jaraji P Henson, Octavia Spencer, Janelle Monae
+
+----- Command: L,Lost -----
+
+----- Command: L,Dune -----
+Stars: Timothee Chalamet, Zendaya
+
+----- Command: F,Octavia Spencer -----
+Hidden Figures
+
+----- Command: F,Harrison Ford -----
+Raiders of the Lost Ark
+Star Wars IV
+Blade Runner 2049
+
+----- Command: F,Victor Lee -----
+
+----- Command: K,Harrison Ford -----
+
+----- Command: K,Steven Spielberg -----
+M  Jaws                           Steven Spielberg       5  Action            129  1975   Stars: Roy Scheider, Richard Dreyfuss
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993   Stars: Sam Neill, Jeff Goldblum
+B  Close Encounters               Steven Spielberg       5  Science Fiction   256  1997   WeeksNYT: 5
+
+----- Command: K,Bee Gees -----
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+
+----- Command: K,Beatles -----
+S  Yesterday                      Beatles                8  Rock              123  1965   Top40: yes
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967   Top40: yes
+S  Yellow Submarine               Beatles                8  Pop               310  1966   Top40: yes
+
+----- Command: A -----
+M  To Kill a Mockingbird          Horton Foote           5  Drama             129  1962   Stars: Gregory Peck, Mary Badham
+M  Ferris Bueller's Day Off       John Hughes            7  Comedy            103  1986   Stars: Matthew Broderick, Alan Ruck, Jennifer Grey
+M  Rocky                          Sylvester Stallone     7  Action            119  1976   Stars: Sylvester Stallone, Carl Weathers
+M  Jaws                           Steven Spielberg       5  Action            129  1975   Stars: Roy Scheider, Richard Dreyfuss
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991   Stars: Alva Rogers, Cora Lee Day
+M  Raiders of the Lost Ark        George Lucas           6  Action            115  1981   Stars: Harrison Ford, Karen Allen
+M  Star Wars IV                   George Lucas           6  Action            121  1977   Stars: Mark Hamill, Carrie Fisher, Harrison Ford, Alec Guiness
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995   Stars: Richard Dreyfuss, Jay Thomas, Glenne Headly
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960   WeeksNYT: 4
+B  Animal Farm                    George Orwell          8  Allegory          112  1945   WeeksNYT: 6
+B  The Great Gatsby               F.Scott Fitzgerald     7  Modernist novel   205  1925   WeeksNYT: 10
+B  The Catcher in the Rye         JD Salinger            3  Coming of Age     234  1951   WeeksNYT: 9
+B  Lord of the Flies              William Golding        6  Adventure         224  1954   WeeksNYT: 3
+B  Of Mice and Men                John Steinbeck         5  Tragedy           107  1937   WeeksNYT: 15
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017   Stars: Ryan Gosling, Harrison Ford
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993   Stars: Sam Neill, Jeff Goldblum
+M  Dune                           Denise Villeneuve      7  Sci-Fi            155  2021   Stars: Timothee Chalamet, Zendaya
+M  Fight Club                     David Fincher         10  Drama            7219  1999   Stars: Brad Pitt, Edward Norton
+M  Percy Jackson and the Light... Chris Columbus         2  Fantasy           119  2010   Stars: Logan Lerman, Alexandra Daddario
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014   Stars: Ralph Fiennes, Saoirse Ronan
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978   Stars: Christopher Reeve, Gene Hackman, Margo Kidder
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002   Stars: Rumi Hiiragi, Miyu Irino
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014   Stars: Ben Affleck, Rosamund Pike
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016   Stars: Mahershala Ali, Naomi Harris
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013   Stars: Leonardo DiCaprio, Jonah Hill
+M  Maximum Overdrive              Stephen King           5  Horror            167  1986   Stars: Emilio Estivez, Pat Hingle, Laura Harrington
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000   WeeksNYT: 0
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009   WeeksNYT: 16
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984   WeeksNYT: 16
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009   WeeksNYT: 15
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015   WeeksNYT: 20
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993   WeeksNYT: 10
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013   WeeksNYT: 1
+B  The Hunger Games               Suzanne Collins        7  Action            284  2008   WeeksNYT: 15
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921   WeeksNYT: 2
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010   WeeksNYT: 5
+S  All Too Well                   Taylor Swift          10  Pop               327  2012   Top40: yes
+S  Ball if I want to              Da Baby               10  Rap               192  2021   Top40: yes
+S  Call out my name               The Weeknd             8  R&B               228  2021   Top40: no
+S  Yesterday                      Beatles                8  Rock              123  1965   Top40: yes
+S  Compass                        The Neighbourhood      8  Indie             167  2018   Top40: yes
+S  Easy on me                     Adele                  6  pop               332  2021   Top40: no
+S  Figures                        Jessie Reyez           8  R&B               240  2018   Top40: no
+S  First Love / Late Spring       Mitski                10  Indie             278  2014   Top40: yes
+S  Frozen                         Sabrina Lauduio        5  R&B               242  2017   Top40: yes
+S  Garden Grove                   Sublime               10  Reggae            262  1998   Top40: no
+S  Hey Jude                       Beatles               10  Rock              431  1968   Top40: yes
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014   Top40: yes
+S  Holy Ghost                     Borns                  8  Choir             256  2015   Top40: yes
+S  kal ho na ho                   singh                  9  Punajbi           241  2009   Top40: no
+S  Let It Be                      Beatles                9  Rock              241  1970   Top40: yes
+S  Monks                          Frank Ocean           10  Pop               199  2012   Top40: yes
+S  More Than a Woman              Bee Gees               9  Pop               195  1977   Top40: no
+S  nasha ha                       Ali zafar              8  normal one        258  2010   Top40: no
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015   Top40: no
+S  Phali dafa                     Atif aslam             9  urdu              284  2017   Top40: no
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018   Top40: yes
+S  Slacker                        Tech N9ne             10  Rap               257  2002   Top40: yes
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015   Top40: yes
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969   Top40: yes
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012   Top40: no
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019   Top40: yes
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021   Top40: no
+S  Tik Tok                        Kesha                  9  Pop               199  2009   Top40: yes
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018   Top40: yes
+S  Wake Up                        Eden                   9  Alternative       279  2015   Top40: no
+M  Hidden Figures                 Theodore Melfi         9  Drama             126  2016   Stars: Jaraji P Henson, Octavia Spencer, Janelle Monae
+S  Africa                         Toto                   7  rock              295  1982   Top40: yes
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967   Top40: yes
+S  Bohemian Rhapsody              Queen                  8  rock              355  1975   Top40: yes
+B  Close Encounters               Steven Spielberg       5  Science Fiction   256  1997   WeeksNYT: 5
+B  Lessons in Chemistry           Bonnie Garmus          5  Humor             320  2022   WeeksNYT: 5
+S  Yellow Submarine               Beatles                8  Pop               310  1966   Top40: yes
+
+----- Command: T -----
+Current:
+YOUR MEDIA LIBRARY
+Movies: 21
+Books: 18
+Songs: 34
+Items: 73
+
+
+----- Command: Q -----
+End of commands.
+Final:
+YOUR MEDIA LIBRARY
+Movies: 21
+Books: 18
+Songs: 34
+Items: 73
+
